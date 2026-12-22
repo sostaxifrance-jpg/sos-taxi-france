@@ -339,7 +339,7 @@ const P=()=>sel.k==="hour"?n.h*sel.ph:(dir==="A"?sel.pA:sel.pB), arP=()=>Math.ro
 let L="fr", step=1, sel=null, dir="A", n={pax:2,big:2,med:0,cab:2,h:3}, payMode="online", REF="";
 try{const s=localStorage.getItem("mcv-lang"); if(T[s])L=s;}catch(e){}
 const qs=new URLSearchParams(location.search); if(T[qs.get("lang")])L=qs.get("lang");
-{const K={aeroports:"air",aeroport:"air",gares:"rail",gare:"rail",parcs:"dis",shopping:"dis",dispo:"hour"}[qs.get("service")]; if(K)R.sort((a,b)=>(b.k===K)-(a.k===K));}
+{const O=r=>r.k==="air"?0:r.k==="rail"?1:r.id==="city"?2:r.id==="dispo"?3:4; R.sort((a,b)=>O(a)-O(b)); const V=qs.get("service"),K={aeroports:"air",aeroport:"air",gares:"rail",gare:"rail",parcs:"dis",shopping:"dis",dispo:"hour",city:"hour",citytour:"hour"}[V],W=V==="citytour"?"city":V; if(K)R.sort((a,b)=>(b.id===W)-(a.id===W)||(b.k===K)-(a.k===K));}
 
 function render(){
  const t=T[L]; document.documentElement.lang=L;
