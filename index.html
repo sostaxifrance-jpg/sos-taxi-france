@@ -156,6 +156,20 @@ footer .fw{padding:11px 22px;font-size:15px}
 h1{padding-bottom:.12em}
 .slog{font:400 clamp(16px,4.4vw,19px)/1.35 Marcellus,serif;color:var(--gold2);margin:0 0 10px}
 </style>
+<style id="drapeaux">
+.langs button[data-l]{color:#fff;font-weight:600;letter-spacing:.02em;border:1px solid rgba(255,255,255,.45);background-origin:border-box;background-size:cover;background-position:center;background-repeat:no-repeat;text-shadow:0 0 3px #000,0 0 3px #000,0 1px 2px #000,0 0 7px rgba(0,0,0,.85);min-width:44px;min-height:32px}
+.langs button[data-l=fr]{background-image:linear-gradient(90deg,#0055A4 33.3%,#fff 33.3% 66.6%,#EF4135 66.6%)}
+.langs button[data-l=en]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30' preserveAspectRatio='xMidYMid slice'%3E%3CclipPath id='a'%3E%3Cpath d='M30 15h30v15zv15H0zH0V0zV0h30z'/%3E%3C/clipPath%3E%3Cpath fill='%23012169' d='M0 0h60v30H0z'/%3E%3Cpath stroke='%23fff' stroke-width='6' d='M0 0l60 30m0-30L0 30'/%3E%3Cpath clip-path='url%28%23a%29' stroke='%23C8102E' stroke-width='4' d='M0 0l60 30m0-30L0 30'/%3E%3Cpath stroke='%23fff' stroke-width='10' d='M30 0v30M0 15h60'/%3E%3Cpath stroke='%23C8102E' stroke-width='6' d='M30 0v30M0 15h60'/%3E%3C/svg%3E")}
+.langs button[data-l=es]{background-image:linear-gradient(180deg,#AA151B 25%,#F1BF00 25% 75%,#AA151B 75%)}
+.langs button[data-l][aria-pressed=true]{color:#fff;border-color:var(--gold2);box-shadow:0 0 0 2px var(--gold2),0 0 12px rgba(243,223,166,.55)}
+.langs button[data-l]:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.langs{gap:8px!important;flex:none}
+.langs button[data-l]{padding-left:9px;padding-right:9px}
+header img,.brand{flex:none}
+@media(min-width:900px){.nav{gap:16px!important;font-size:14px!important}}
+@media(min-width:900px) and (max-width:1139px){.nav{display:none!important}.langs{margin-left:auto!important}}
+@media(max-width:379px){.langs{gap:5px!important}.langs button[data-l]{min-width:38px;padding-left:5px;padding-right:5px}}
+</style>
 </head>
 <body>
 <header class="top">
